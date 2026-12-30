@@ -53,8 +53,8 @@
 | 11 | `08_revision_checks.py`, `10_measurement_rq2_checks.py` | 심사 대응 추가 분석 |
 | 12 | `09_human_verification_sheet.py` | 사람 검증 제안용 검증표 생성 |
 | 13 | `11_docx_three_line_tables.py` | 원고 docx 표를 학술지 3선 표 서식으로 변환 |
-| 14 | `12_presubmission_checks.py` | 투고 전 점검: 기관 언급 중복 집계 수정, 어휘 지표 미검출, Friedman 검정 집합, 부트스트랩 영분모, 유효 분모, 모델별 채점 일치도 |
-| 15 | `13_presubmission_ml.py` | 투고 전 점검: 중복 없이 센 기관 언급 수로 표 10(교차검증 R²)과 그림 7(SHAP) 재추정 |
+| 14 | `12_presubmission_checks.py` | 기관 언급 중복 집계 수정, 어휘 지표 미검출, Friedman 검정 집합, 부트스트랩 영분모, 유효 분모, 모델별 채점 일치도 |
+| 15 | `13_presubmission_ml.py` | 중복 없이 센 기관 언급 수로 표 10(교차검증 R²)과 그림 7(SHAP) 재추정 |
 
 ## 재현 방법
 
@@ -84,7 +84,7 @@ pandoc manuscript_full_ko.md -o manuscript_full_ko.docx --columns=2000 --resourc
 python ../scripts/11_docx_three_line_tables.py manuscript_full_ko.docx
 ```
 
-## 투고 전 점검 (2026-11-23)
+## 추가 점검 (2026-11-23)
 
 보관된 응답과 채점 결과만으로 다시 계산하며 API 키가 필요 없습니다. 결과는 `results/presubmission/`에 저장됩니다.
 
