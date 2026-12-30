@@ -3,7 +3,7 @@
 **한국 소비자를 위한 거대언어모델(LLM) 핀테크 자문 감사: 다중 모델·합성 페르소나 기반 실증 분석**
 (Auditing Large Language Model FinTech Advice for Korean Consumers)
 
-조천룡(Tianlong Zhao) · 성균관대학교 일반대학원 핀테크융합전공 · 『재무관리연구』 투고 예정
+조천룡(Tianlong Zhao) · 성균관대학교 일반대학원 핀테크융합전공
 
 이 저장소에는 위 논문의 원고, 데이터, 분석 코드, 결과가 들어 있습니다.
 
