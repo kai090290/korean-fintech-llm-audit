@@ -93,7 +93,7 @@ python scripts/12_presubmission_checks.py
 python scripts/13_presubmission_ml.py
 ```
 
-- **기관 언급 수 중복 집계 수정:** `03b_response_features.py`는 이제 같은 글자에 겹쳐 맞는 패턴(예: `금융위원회`와 `금융위`)을 한 번으로 셉니다. 학술대회 발표본에 쓴 옛 방식은 `_count_matches_raw`로 남겨 두었습니다. 보관된 `data/response_features.csv`는 옛 방식의 값이므로, `03b`를 다시 실행하면 기관 언급 횟수가 바뀝니다(유효 응답 2,998개 중 730개).
+- **기관 언급 수 중복 집계 수정:** `03b_response_features.py`는 이제 같은 글자에 겹쳐 맞는 패턴(예: `금융위원회`와 `금융위`)을 한 번으로 셉니다. 보관된 `data/response_features.csv`는 옛 방식의 값이므로, `03b`를 다시 실행하면 기관 언급 횟수가 바뀝니다(유효 응답 2,998개 중 730개).
 - **어휘 지표:** 사전에 정의한 표현의 검출 여부이며 의미상의 언급률이 아닙니다. `lexical_human_review_sample.csv`는 사람 검토용 표본(106개 응답)입니다.
 - **패키지 버전:** 재계산에 쓴 정확한 버전은 `requirements-lock.txt`에 있습니다.
 
